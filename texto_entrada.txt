@@ -1,0 +1,57 @@
+inicio
+entero Contador valor-maximo num_elementos total_Items
+real precio-total area_circulo Promedio-General
+cadena nombre-completo mensaje_Error Texto-Principal
+booleano es-valido tiene_Datos flag_Activo
+
+si Contador es-mayor entonces
+    mientras num_elementos repite
+        imprimir mensaje_Error
+        leer nombre-completo
+        precio-total area_circulo
+    hasta valor-maximo
+    
+    para total_Items hacer
+        desde inicio hasta fin
+        Promedio-General Texto-Principal
+    fin
+sino
+    retorna verdadero
+    imprimir falso
+fin
+
+funcion calcular-promedio
+    entero suma_Total contador_Items
+    real resultado_Final
+    si es-valido y tiene_Datos entonces
+        para contador_Items hacer
+            suma_Total resultado_Final
+        fin
+    sino
+        retorna falso
+    fin
+fin
+
+clase Mi-Clase
+    objeto nuevo_Objeto dato_Principal
+    este nombre-completo
+    arreglo lista-numeros valores_Array
+    cadena info_Usuario mensaje-sistema
+fin
+
+mientras flag_Activo repite
+    leer dato_Principal
+    imprimir info_Usuario
+    si no es-valido entonces
+        romper
+    sino
+        continuar
+    fin
+hasta
+
+entero x y z1 valor123
+cadena var_temp CONSTANTE_MAX Titulo-Documento
+booleano esPar esValido_Sistema bandera-control
+
+123invalido $simbolo @error precio#total
+valor$incorrecto nombre@mal usuario!error
